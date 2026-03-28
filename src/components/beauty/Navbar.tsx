@@ -30,11 +30,10 @@ const Navbar = () => {
       }`}
     >
       <div className="container mx-auto flex items-center justify-between px-4">
-        <a href="#hero" className="font-display text-2xl font-bold text-foreground tracking-wide">
-          BRAND NAME
+        <a href="#hero" className="font-display text-xl font-bold text-foreground tracking-wide">
+          Artistry by Tanya
         </a>
 
-        {/* Desktop */}
         <ul className="hidden md:flex items-center gap-8">
           {NAV_LINKS.map((l) => (
             <li key={l.href}>
@@ -48,11 +47,15 @@ const Navbar = () => {
           ))}
         </ul>
 
-        <a href="#contact" className="hidden md:inline-flex btn-primary text-xs">
-          Shop Now
+        <a
+          href="https://instagram.com/artistrybytanya__"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hidden md:inline-flex btn-primary text-xs"
+        >
+          View on Instagram
         </a>
 
-        {/* Mobile toggle */}
         <button
           onClick={() => setOpen(!open)}
           className="md:hidden text-foreground p-2"
@@ -62,7 +65,6 @@ const Navbar = () => {
         </button>
       </div>
 
-      {/* Mobile menu */}
       {open && (
         <div className="md:hidden bg-background/95 backdrop-blur-lg border-t border-border">
           <ul className="flex flex-col items-center gap-4 py-6">
@@ -78,8 +80,14 @@ const Navbar = () => {
               </li>
             ))}
             <li>
-              <a href="#contact" onClick={() => setOpen(false)} className="btn-primary text-xs">
-                Shop Now
+              <a
+                href="https://instagram.com/artistrybytanya__"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setOpen(false)}
+                className="btn-primary text-xs"
+              >
+                View on Instagram
               </a>
             </li>
           </ul>

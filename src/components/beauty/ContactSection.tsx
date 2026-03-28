@@ -45,11 +45,11 @@ const ContactSection = () => {
                   onChange={(e) => setForm({ ...form, message: e.target.value })}
                   rows={4}
                   className="w-full rounded-xl border border-border bg-background px-4 py-3 font-body text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-primary/30 transition-shadow resize-none"
-                  placeholder="Tell us what you need..."
+                  placeholder="Tell us about your inquiry..."
                 />
               </div>
               <button type="submit" className="btn-primary flex items-center gap-2">
-                <Send className="w-4 h-4" /> Send Message
+                <Send className="w-4 h-4" /> Send Inquiry
               </button>
             </form>
           </AnimatedSection>
@@ -57,8 +57,8 @@ const ContactSection = () => {
           <AnimatedSection delay={0.2}>
             <div className="space-y-6">
               <div className="glass-card rounded-2xl p-6">
-                <h3 className="font-display text-base font-semibold text-foreground mb-2">Order via WhatsApp</h3>
-                <p className="font-body text-sm text-muted-foreground mb-4">Quick orders and custom requests — just a message away.</p>
+                <h3 className="font-display text-base font-semibold text-foreground mb-2">Message on WhatsApp</h3>
+                <p className="font-body text-sm text-muted-foreground mb-4">Quick inquiries and custom requests — just a message away.</p>
                 <a
                   href="https://wa.me/91XXXXXXXXXX"
                   target="_blank"
@@ -70,22 +70,22 @@ const ContactSection = () => {
               </div>
 
               <div className="glass-card rounded-2xl p-6">
-                <h3 className="font-display text-base font-semibold text-foreground mb-2">Follow Us</h3>
-                <p className="font-body text-sm text-muted-foreground mb-4">Stay updated with our latest designs and offers on Instagram.</p>
+                <h3 className="font-display text-base font-semibold text-foreground mb-2">Follow & DM on Instagram</h3>
+                <p className="font-body text-sm text-muted-foreground mb-4">Browse our latest designs and send us a message on Instagram.</p>
                 <a
-                  href="https://instagram.com/yourbrand"
+                  href="https://instagram.com/artistrybytanya__"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-secondary inline-flex items-center gap-2 text-xs"
                 >
-                  @yourbrand
+                  @artistrybytanya__
                 </a>
               </div>
 
               <div className="glass-card rounded-2xl p-6">
-                <h3 className="font-display text-base font-semibold text-foreground mb-2">Location</h3>
-                <p className="font-body text-sm text-muted-foreground">Based in [City, India]</p>
-                <p className="font-body text-sm text-muted-foreground">Delivering Pan-India · COD Available</p>
+                <h3 className="font-display text-base font-semibold text-foreground mb-2">Shipping Info</h3>
+                <p className="font-body text-sm text-muted-foreground">PAN India Shipping Available</p>
+                <p className="font-body text-sm text-muted-foreground">Prepaid Orders Only · No COD</p>
               </div>
             </div>
           </AnimatedSection>

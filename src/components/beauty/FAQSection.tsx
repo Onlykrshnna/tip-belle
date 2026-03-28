@@ -3,12 +3,13 @@ import { ChevronDown } from "lucide-react";
 import AnimatedSection from "./AnimatedSection";
 
 const FAQS = [
-  { q: "How do I order?", a: "Simply browse our collection, choose your favorite set, and place your order via our website or WhatsApp. It's that easy!" },
-  { q: "How long does delivery take?", a: "We ship pan-India within 3-7 business days. Express delivery options are also available for select cities." },
-  { q: "Are the nails reusable?", a: "Yes! Our press-on nails are designed to be reusable. With proper care and removal, you can wear each set multiple times." },
-  { q: "Do you offer custom designs?", a: "Absolutely! We love creating custom sets. DM us on Instagram or message us on WhatsApp with your design ideas." },
-  { q: "Is COD available?", a: "Yes, Cash on Delivery is available for most pin codes across India. Select COD at checkout." },
-  { q: "How do I care for my press-on nails?", a: "Gently remove with warm water, clean off adhesive residue, and store in the original box. Avoid using harsh chemicals." },
+  { q: "What are press-on nails?", a: "Press-on nails are pre-designed artificial nails that you can apply at home in minutes without salon visits. They're reusable, trendy, and give you a salon-quality finish instantly." },
+  { q: "How long does application take?", a: "Just 10 minutes! Our press-on nails come with easy-to-follow instructions and all the tools you need for a quick, mess-free application." },
+  { q: "Are these reusable?", a: "Yes! With proper care and gentle removal, each set can be worn multiple times. We include care tips with every order." },
+  { q: "Do you ship PAN India?", a: "Absolutely! We ship across India. Your press-on nail set will be carefully packaged and delivered right to your doorstep." },
+  { q: "Is COD available?", a: "Currently we operate on a prepaid basis only. No COD is available. We accept all major payment methods for a smooth checkout experience." },
+  { q: "How can I inquire about a set?", a: "You can reach us through Instagram DM (@artistrybytanya__) or WhatsApp. We're happy to help you choose the perfect set!" },
+  { q: "Can I ask for custom designs?", a: "Of course! We love creating custom sets. Share your design ideas via Instagram or WhatsApp and we'll craft something beautiful just for you." },
 ];
 
 const FAQSection = () => {

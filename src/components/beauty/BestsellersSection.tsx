@@ -5,17 +5,17 @@ import product3 from "@/assets/product-3.jpg";
 import product4 from "@/assets/product-4.jpg";
 
 const PRODUCTS = [
-  { img: product1, name: "Rose Gold Luxe Set", desc: "Elegant shimmer for special occasions", price: "₹499" },
-  { img: product2, name: "Crystal Dream Set", desc: "Sparkling rhinestone accents", price: "₹599" },
-  { img: product3, name: "Classic French Tips", desc: "Timeless French manicure style", price: "₹399" },
-  { img: product4, name: "Floral Fantasy Set", desc: "Hand-painted floral art designs", price: "₹549" },
+  { img: product1, name: "Rose Gold Luxe Set", desc: "Elegant shimmer for special occasions", tags: ["Glossy", "Soft Glam"] },
+  { img: product2, name: "Crystal Dream Set", desc: "Sparkling rhinestone accents", tags: ["Chrome", "Bridal"] },
+  { img: product3, name: "Classic French Tips", desc: "Timeless French manicure style", tags: ["Minimal", "Everyday"] },
+  { img: product4, name: "Floral Fantasy Set", desc: "Hand-painted floral art designs", tags: ["Floral", "Cute Luxe"] },
 ];
 
 const BestsellersSection = () => (
   <section id="collection" className="section-padding bg-cream">
     <div className="container mx-auto px-4">
       <AnimatedSection className="text-center mb-16">
-        <p className="font-body text-xs tracking-[0.3em] uppercase text-primary mb-3">Bestsellers</p>
+        <p className="font-body text-xs tracking-[0.3em] uppercase text-primary mb-3">Featured Designs</p>
         <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground">
           Our Most-Loved Collections
         </h2>
@@ -28,7 +28,7 @@ const BestsellersSection = () => (
               <div className="aspect-[4/5] overflow-hidden">
                 <img
                   src={p.img}
-                  alt={p.name + " - premium press-on nail set"}
+                  alt={p.name + " - Artistry by Tanya press-on nail design"}
                   loading="lazy"
                   width={640}
                   height={800}
@@ -38,10 +38,19 @@ const BestsellersSection = () => (
               <div className="p-5">
                 <h3 className="font-display text-sm font-semibold text-foreground mb-1">{p.name}</h3>
                 <p className="font-body text-xs text-muted-foreground mb-3">{p.desc}</p>
-                <div className="flex items-center justify-between">
-                  <span className="font-display text-lg font-bold text-accent">{p.price}</span>
-                  <button className="btn-primary text-[10px] px-5 py-2">Add to Cart</button>
+                <div className="flex flex-wrap gap-1.5 mb-3">
+                  {p.tags.map((tag) => (
+                    <span key={tag} className="px-2 py-0.5 rounded-full bg-blush/40 text-[10px] font-body text-foreground/70">{tag}</span>
+                  ))}
                 </div>
+                <a
+                  href="https://instagram.com/artistrybytanya__"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-body text-xs text-primary font-medium hover:text-accent transition-colors"
+                >
+                  View Details →
+                </a>
               </div>
             </div>
           </AnimatedSection>
