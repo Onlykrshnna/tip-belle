@@ -7,12 +7,12 @@ import product4 from "@/assets/product-4.jpg";
 import aboutImg from "@/assets/about-beauty.jpg";
 
 const IMAGES = [
-  { src: gallery1, alt: "Beauty products flat lay", span: "col-span-2 row-span-2" },
-  { src: product1, alt: "Luxury nail art packaging" },
-  { src: product3, alt: "French tip press-on nails" },
-  { src: gallery2, alt: "Pink cosmetics collection" },
-  { src: product4, alt: "Floral nail art design" },
-  { src: aboutImg, alt: "Beauty workspace setup", span: "col-span-2" },
+  { src: gallery1, alt: "Artistry by Tanya nail art flat lay", span: "col-span-2 row-span-2" },
+  { src: product1, alt: "Luxury press-on nail packaging" },
+  { src: product3, alt: "French tip press-on nails close-up" },
+  { src: gallery2, alt: "Pink press-on nail collection" },
+  { src: product4, alt: "Floral nail art design by Artistry by Tanya" },
+  { src: aboutImg, alt: "Artistry by Tanya workspace and nail designs", span: "col-span-2" },
 ];
 
 const GallerySection = () => (

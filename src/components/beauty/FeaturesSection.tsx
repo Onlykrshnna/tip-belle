@@ -1,15 +1,15 @@
-import { Sparkles, Recycle, Paintbrush, Feather, Truck, Gem, Heart, Star } from "lucide-react";
+import { Clock, Recycle, Paintbrush, Feather, Truck, Gem, Heart, Sparkles } from "lucide-react";
 import AnimatedSection from "./AnimatedSection";
 
 const FEATURES = [
-  { icon: Sparkles, title: "Handmade with Care", desc: "Every set is crafted by hand with love and attention to detail." },
-  { icon: Recycle, title: "Reusable & Eco-Friendly", desc: "Designed to be worn multiple times, reducing waste beautifully." },
-  { icon: Paintbrush, title: "Trendy Custom Designs", desc: "Stay ahead of trends with our exclusive, fashion-forward styles." },
-  { icon: Feather, title: "Lightweight & Comfortable", desc: "So light you'll forget you're wearing them — all-day comfort." },
-  { icon: Truck, title: "Pan-India Delivery", desc: "We deliver across the country with fast, safe shipping." },
-  { icon: Gem, title: "Premium Quality", desc: "Only the finest materials for a salon-quality finish at home." },
-  { icon: Heart, title: "Beginner Friendly", desc: "Easy application — no skill or tools needed, just stick and go." },
-  { icon: Star, title: "100+ Designs", desc: "A growing collection to match every mood, outfit, and occasion." },
+  { icon: Clock, title: "10 Minute Application", desc: "Salon-quality nails in just 10 minutes — no appointments needed." },
+  { icon: Recycle, title: "Reusable Quality", desc: "Designed to be worn multiple times with proper care." },
+  { icon: Feather, title: "Lightweight Wear", desc: "So light you'll forget you're wearing them — all-day comfort." },
+  { icon: Paintbrush, title: "Trend-Forward Designs", desc: "Stay ahead of trends with exclusive, fashion-forward styles." },
+  { icon: Sparkles, title: "Aesthetic Packaging", desc: "Beautiful packaging that makes every set feel like a gift." },
+  { icon: Truck, title: "PAN India Shipping", desc: "We deliver across India with fast, safe shipping." },
+  { icon: Gem, title: "Beautiful Finish", desc: "Premium materials for a salon-quality, long-lasting finish." },
+  { icon: Heart, title: "Perfect for Any Occasion", desc: "From daily wear to events — a design for every moment." },
 ];
 
 const FeaturesSection = () => (
@@ -18,7 +18,7 @@ const FeaturesSection = () => (
       <AnimatedSection className="text-center mb-16">
         <p className="font-body text-xs tracking-[0.3em] uppercase text-primary mb-3">Why Choose Us</p>
         <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground">
-          Designed for the Modern Woman
+          Why Choose Our Press-Ons
         </h2>
       </AnimatedSection>
 

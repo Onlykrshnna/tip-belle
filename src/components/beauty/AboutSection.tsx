@@ -8,7 +8,7 @@ const AboutSection = () => (
         <div className="rounded-3xl overflow-hidden shadow-soft">
           <img
             src={aboutImg}
-            alt="Beauty brand workspace with nail art supplies and pink flowers"
+            alt="Artistry by Tanya nail art workspace with designs and flowers"
             loading="lazy"
             width={640}
             height={800}
@@ -20,15 +20,18 @@ const AboutSection = () => (
       <AnimatedSection delay={0.2}>
         <p className="font-body text-xs tracking-[0.3em] uppercase text-primary mb-3">Our Story</p>
         <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-6">
-          Born from a Love for Beauty & Self-Expression
+          Beauty, Crafted with Passion
         </h2>
         <p className="font-body text-muted-foreground leading-relaxed mb-4">
-          We believe every woman deserves to feel elegant, confident, and beautiful — starting with her fingertips. Our press-on nails are handmade with premium materials, designed to be lightweight, comfortable, and reusable.
+          Artistry by Tanya was born from a love for nail art and self-expression. Each press-on nail set is handmade with premium materials — designed to be lightweight, comfortable, and beautifully reusable.
+        </p>
+        <p className="font-body text-muted-foreground leading-relaxed mb-4">
+          With a quick 10-minute application, you get salon-quality nails without the salon visit. Whether it's a special occasion, everyday glam, or a custom design — every set is crafted to make you feel elegant and confident.
         </p>
         <p className="font-body text-muted-foreground leading-relaxed mb-6">
-          Each set is a wearable piece of art, inspired by the latest beauty trends and crafted for effortless application. No salon visit needed — just press, glam, and go.
+          Trusted by over 2,500 beauty lovers across India and shipped PAN India with care.
         </p>
-        <a href="#collection" className="btn-primary">Explore Collection</a>
+        <a href="#collection" className="btn-primary">Explore Designs</a>
       </AnimatedSection>
     </div>
   </section>

@@ -8,7 +8,7 @@ const PromoSection = () => (
         <div className="relative rounded-3xl overflow-hidden">
           <img
             src={promoImg}
-            alt="Special offer gift box with elegant pink packaging"
+            alt="Artistry by Tanya loyalty card and special offers"
             loading="lazy"
             width={1280}
             height={640}
@@ -16,14 +16,27 @@ const PromoSection = () => (
           />
           <div className="absolute inset-0 bg-gradient-to-r from-foreground/70 via-foreground/40 to-transparent flex items-center">
             <div className="p-8 md:p-16 max-w-lg">
-              <p className="font-body text-xs tracking-[0.3em] uppercase text-blush mb-3">Limited Time</p>
+              <p className="font-body text-xs tracking-[0.3em] uppercase text-blush mb-3">Exclusive Perks</p>
               <h2 className="font-display text-2xl md:text-4xl font-bold text-primary-foreground mb-4">
-                Get 15% Off Your First Order
+                Join Our Loyal Beauties Club
               </h2>
-              <p className="font-body text-sm text-blush/90 mb-6">
-                Join our community of beauty lovers. Use code <span className="font-semibold text-primary-foreground">GLOW15</span> at checkout.
+              <p className="font-body text-sm text-blush/90 mb-3">
+                ✨ Loyal client discounts on repeat orders
               </p>
-              <a href="#contact" className="btn-primary">Claim Offer</a>
+              <p className="font-body text-sm text-blush/90 mb-3">
+                🌸 Early access to new collection drops
+              </p>
+              <p className="font-body text-sm text-blush/90 mb-6">
+                💅 Custom set inquiry perks for returning clients
+              </p>
+              <a
+                href="https://instagram.com/artistrybytanya__"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary"
+              >
+                Follow for Updates
+              </a>
             </div>
           </div>
         </div>
