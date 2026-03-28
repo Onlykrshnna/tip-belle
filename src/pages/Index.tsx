@@ -1,3 +1,4 @@
+import LoadingWrapper from "@/components/beauty/LoadingScreen";
 import Navbar from "@/components/beauty/Navbar";
 import HeroSection from "@/components/beauty/HeroSection";
 import AboutSection from "@/components/beauty/AboutSection";
@@ -16,26 +17,28 @@ import WhatsAppButton from "@/components/beauty/WhatsAppButton";
 import ScrollToTop from "@/components/beauty/ScrollToTop";
 
 const Index = () => (
-  <div className="min-h-screen bg-background">
-    <Navbar />
-    <main>
-      <HeroSection />
-      <BrandStatsSection />
-      <AboutSection />
-      <HighlightsSection />
-      <BestsellersSection />
-      <FeaturesSection />
-      <HowItWorksSection />
-      <GallerySection />
-      <TestimonialsSection />
-      <PromoSection />
-      <FAQSection />
-      <ContactSection />
-    </main>
-    <Footer />
-    <WhatsAppButton />
-    <ScrollToTop />
-  </div>
+  <LoadingWrapper>
+    <div className="min-h-screen bg-background">
+      <Navbar />
+      <main>
+        <HeroSection />
+        <BrandStatsSection />
+        <AboutSection />
+        <HighlightsSection />
+        <BestsellersSection />
+        <FeaturesSection />
+        <HowItWorksSection />
+        <GallerySection />
+        <TestimonialsSection />
+        <PromoSection />
+        <FAQSection />
+        <ContactSection />
+      </main>
+      <Footer />
+      <WhatsAppButton />
+      <ScrollToTop />
+    </div>
+  </LoadingWrapper>
 );
 
 export default Index;
