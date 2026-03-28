@@ -1,0 +1,35 @@
+import AnimatedSection from "./AnimatedSection";
+import promoImg from "@/assets/promo-banner.jpg";
+
+const PromoSection = () => (
+  <section className="section-padding bg-cream overflow-hidden">
+    <div className="container mx-auto px-4">
+      <AnimatedSection>
+        <div className="relative rounded-3xl overflow-hidden">
+          <img
+            src={promoImg}
+            alt="Special offer gift box with elegant pink packaging"
+            loading="lazy"
+            width={1280}
+            height={640}
+            className="w-full h-64 md:h-96 object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-foreground/70 via-foreground/40 to-transparent flex items-center">
+            <div className="p-8 md:p-16 max-w-lg">
+              <p className="font-body text-xs tracking-[0.3em] uppercase text-blush mb-3">Limited Time</p>
+              <h2 className="font-display text-2xl md:text-4xl font-bold text-primary-foreground mb-4">
+                Get 15% Off Your First Order
+              </h2>
+              <p className="font-body text-sm text-blush/90 mb-6">
+                Join our community of beauty lovers. Use code <span className="font-semibold text-primary-foreground">GLOW15</span> at checkout.
+              </p>
+              <a href="#contact" className="btn-primary">Claim Offer</a>
+            </div>
+          </div>
+        </div>
+      </AnimatedSection>
+    </div>
+  </section>
+);
+
+export default PromoSection;
