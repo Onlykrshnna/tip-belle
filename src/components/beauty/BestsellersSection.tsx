@@ -5,19 +5,19 @@ import product3 from "@/assets/product-3.jpg";
 import product4 from "@/assets/product-4.jpg";
 
 const PRODUCTS = [
-  { img: product1, name: "Rose Gold Luxe Set", desc: "Elegant shimmer for special occasions", tags: ["Glossy", "Soft Glam"] },
-  { img: product2, name: "Crystal Dream Set", desc: "Sparkling rhinestone accents", tags: ["Chrome", "Bridal"] },
-  { img: product3, name: "Classic French Tips", desc: "Timeless French manicure style", tags: ["Minimal", "Everyday"] },
-  { img: product4, name: "Floral Fantasy Set", desc: "Hand-painted floral art designs", tags: ["Floral", "Cute Luxe"] },
+  { img: product1, name: "Acrylic Extensions", desc: "Long-lasting, durable and perfectly shaped", tags: ["Artistry", "Durable"] },
+  { img: product2, name: "Gel Nail Art", desc: "Intricate hand-painted designs with gel finish", tags: ["Creative", "Shine"] },
+  { img: product3, name: "Luxe Manicure", desc: "Complete care for your natural nails", tags: ["Relaxing", "Care"] },
+  { img: product4, name: "Eyelash Extensions", desc: "Enhance your look with premium lashes", tags: ["Volume", "Classic"] },
 ];
 
 const BestsellersSection = () => (
-  <section id="collection" className="section-padding bg-cream">
+  <section id="services" className="section-padding bg-cream">
     <div className="container mx-auto px-4">
       <AnimatedSection className="text-center mb-16">
-        <p className="font-body text-xs tracking-[0.3em] uppercase text-primary mb-3">Featured Designs</p>
+        <p className="font-body text-xs tracking-[0.3em] uppercase text-primary mb-3">Our Services</p>
         <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground">
-          Our Most-Loved Collections
+          Premium Nail & Beauty Care
         </h2>
       </AnimatedSection>
 
@@ -28,7 +28,7 @@ const BestsellersSection = () => (
               <div className="aspect-[4/5] overflow-hidden">
                 <img
                   src={p.img}
-                  alt={p.name + " - Artistry by Tanya press-on nail design"}
+                  alt={p.name + " - Tip Belle professional service"}
                   loading="lazy"
                   width={640}
                   height={800}
@@ -44,12 +44,12 @@ const BestsellersSection = () => (
                   ))}
                 </div>
                 <a
-                  href="https://instagram.com/artistrybytanya__"
+                  href="https://instagram.com/tipbelle.official"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="font-body text-xs text-primary font-medium hover:text-accent transition-colors"
                 >
-                  View Details →
+                  Book on Instagram →
                 </a>
               </div>
             </div>

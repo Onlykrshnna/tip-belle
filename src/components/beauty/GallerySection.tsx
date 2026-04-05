@@ -7,12 +7,12 @@ import product4 from "@/assets/product-4.jpg";
 import aboutImg from "@/assets/about-beauty.jpg";
 
 const IMAGES = [
-  { src: gallery1, alt: "Artistry by Tanya nail art flat lay", span: "col-span-2 row-span-2" },
-  { src: product1, alt: "Luxury press-on nail packaging" },
-  { src: product3, alt: "French tip press-on nails close-up" },
-  { src: gallery2, alt: "Pink press-on nail collection" },
-  { src: product4, alt: "Floral nail art design by Artistry by Tanya" },
-  { src: aboutImg, alt: "Artistry by Tanya workspace and nail designs", span: "col-span-2" },
+  { src: gallery1, alt: "Tip Belle professional nail art", span: "col-span-2 row-span-2" },
+  { src: product1, alt: "Luxe nail care experience at Tip Belle" },
+  { src: product3, alt: "Natural-looking nail extensions" },
+  { src: gallery2, alt: "Vibrant nail colors and designs" },
+  { src: product4, alt: "Intricate floral nail art by Tip Belle" },
+  { src: aboutImg, alt: "Our Patel Nagar studio workspace", span: "col-span-2" },
 ];
 
 const GallerySection = () => (

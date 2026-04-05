@@ -49,7 +49,7 @@ const LoadingScreen = ({ onComplete }: { onComplete: () => void }) => {
         transition={{ delay: 0.2, duration: 0.6 }}
         className="font-display text-3xl sm:text-4xl font-bold text-foreground tracking-wide mb-2"
       >
-        Artistry by Tanya
+        Tip Belle
       </motion.p>
 
       <motion.p
@@ -58,7 +58,7 @@ const LoadingScreen = ({ onComplete }: { onComplete: () => void }) => {
         transition={{ delay: 0.5, duration: 0.5 }}
         className="font-body text-xs tracking-[0.3em] uppercase text-muted-foreground mb-8"
       >
-        Press on nails 💅
+        Nail Salon 💅
       </motion.p>
 
       {/* Loading bar */}

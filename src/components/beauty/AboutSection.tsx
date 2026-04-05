@@ -20,18 +20,18 @@ const AboutSection = () => (
       <AnimatedSection delay={0.2}>
         <p className="font-body text-xs tracking-[0.3em] uppercase text-primary mb-3">Our Story</p>
         <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-6">
-          Beauty, Crafted with Passion
+          Tip Belle: Beauty, Crafted with Passion
         </h2>
         <p className="font-body text-muted-foreground leading-relaxed mb-4">
-          Artistry by Tanya was born from a love for nail art and self-expression. Each press-on nail set is handmade with premium materials — designed to be lightweight, comfortable, and beautifully reusable.
+          Hare Krishna 🌿. At Tip Belle, we believe that your nails are an extension of your personality. Our studio in Patel Nagar is dedicated to providing top-tier nail artistry, extensions, and luxe care.
         </p>
         <p className="font-body text-muted-foreground leading-relaxed mb-4">
-          With a quick 10-minute application, you get salon-quality nails without the salon visit. Whether it's a special occasion, everyday glam, or a custom design — every set is crafted to make you feel elegant and confident.
+          Founded by Krishika Aneja, our mission is to serve your nail goals daily. Whether you're looking for elegant extensions or intricate nail art, our team of experts ensures a premium experience that leaves you feeling confident and beautiful.
         </p>
         <p className="font-body text-muted-foreground leading-relaxed mb-6">
-          Trusted by over 2,500 beauty lovers across India and shipped PAN India with care.
+          Join our community of over 400 followers and discover why we're the go-to destination for nail enthusiasts.
         </p>
-        <a href="#collection" className="btn-primary">Explore Designs</a>
+        <a href="#contact" className="btn-primary">Book an Appointment</a>
       </AnimatedSection>
     </div>
   </section>

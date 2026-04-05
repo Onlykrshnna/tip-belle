@@ -2,12 +2,13 @@ import AnimatedSection from "./AnimatedSection";
 import { motion } from "framer-motion";
 
 const HIGHLIGHTS = [
-  { label: "NAILFIES 3.0", emoji: "💅" },
-  { label: "REVIEWS 2.0", emoji: "⭐" },
-  { label: "PRESSONS", emoji: "✨" },
-  { label: "PRESSONS", emoji: "💖" },
-  { label: "NAILFIES 2.0", emoji: "📸" },
-  { label: "WORK SCENES", emoji: "🎨" },
+  { label: "REVIEWS", emoji: "💌" },
+  { label: "MARCH OFFERS", emoji: "🎁" },
+  { label: "NAILS", emoji: "💅" },
+  { label: "TIPBELLE", emoji: "✨" },
+  { label: "OFFERS", emoji: "✨" },
+  { label: "EYELASHES", emoji: "👁️" },
+  { label: "STUDENTS", emoji: "👥" },
 ];
 
 const HighlightsSection = () => (

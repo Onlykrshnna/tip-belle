@@ -3,12 +3,12 @@ import { Instagram, Clock, Recycle, Truck, Ban } from "lucide-react";
 import AnimatedSection from "./AnimatedSection";
 
 const STATS = [
-  { icon: Instagram, value: "135", label: "Posts" },
-  { icon: Instagram, value: "2,566", label: "Followers" },
-  { icon: Clock, value: "10 min", label: "Application" },
-  { icon: Recycle, value: "Reusable", label: "Quality" },
-  { icon: Truck, value: "PAN India", label: "Shipping" },
-  { icon: Ban, value: "No COD", label: "Prepaid Only" },
+  { icon: Instagram, value: "237", label: "Posts" },
+  { icon: Instagram, value: "402", label: "Followers" },
+  { icon: Instagram, value: "1", label: "Following" },
+  { icon: Clock, value: "Daily", label: "Service" },
+  { icon: Recycle, value: "Luxe", label: "Care" },
+  { icon: Truck, value: "Patel Nagar", label: "Location" },
 ];
 
 const BrandStatsSection = () => (

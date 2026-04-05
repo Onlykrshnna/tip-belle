@@ -8,7 +8,7 @@ const PromoSection = () => (
         <div className="relative rounded-3xl overflow-hidden">
           <img
             src={promoImg}
-            alt="Artistry by Tanya loyalty card and special offers"
+            alt="Tip Belle loyalty card and special offers"
             loading="lazy"
             width={1280}
             height={640}
@@ -18,19 +18,19 @@ const PromoSection = () => (
             <div className="p-8 md:p-16 max-w-lg">
               <p className="font-body text-xs tracking-[0.3em] uppercase text-blush mb-3">Exclusive Perks</p>
               <h2 className="font-display text-2xl md:text-4xl font-bold text-primary-foreground mb-4">
-                Join Our Loyal Beauties Club
+                Join Tip Belle's Loyal Club
               </h2>
               <p className="font-body text-sm text-blush/90 mb-3">
-                ✨ Loyal client discounts on repeat orders
+                ✨ Special discounts for regular clients
               </p>
               <p className="font-body text-sm text-blush/90 mb-3">
-                🌸 Early access to new collection drops
+                🌸 Priority bookings for festivals
               </p>
               <p className="font-body text-sm text-blush/90 mb-6">
-                💅 Custom set inquiry perks for returning clients
+                💅 Exclusive nail art designs for our club members
               </p>
               <a
-                href="https://instagram.com/artistrybytanya__"
+                href="https://instagram.com/tipbelle.official"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary"

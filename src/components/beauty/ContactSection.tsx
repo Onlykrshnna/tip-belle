@@ -58,9 +58,9 @@ const ContactSection = () => {
             <div className="space-y-6">
               <div className="glass-card rounded-2xl p-6">
                 <h3 className="font-display text-base font-semibold text-foreground mb-2">Message on WhatsApp</h3>
-                <p className="font-body text-sm text-muted-foreground mb-4">Quick inquiries and custom requests — just a message away.</p>
+                <p className="font-body text-sm text-muted-foreground mb-4">Quick inquiries and bookings — just a message away.</p>
                 <a
-                  href="https://wa.me/91XXXXXXXXXX"
+                  href="https://wa.me/919266677222"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-primary inline-flex items-center gap-2 text-xs"
@@ -73,19 +73,19 @@ const ContactSection = () => {
                 <h3 className="font-display text-base font-semibold text-foreground mb-2">Follow & DM on Instagram</h3>
                 <p className="font-body text-sm text-muted-foreground mb-4">Browse our latest designs and send us a message on Instagram.</p>
                 <a
-                  href="https://instagram.com/artistrybytanya__"
+                  href="https://instagram.com/tipbelle.official"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-secondary inline-flex items-center gap-2 text-xs"
                 >
-                  @artistrybytanya__
+                  @tipbelle.official
                 </a>
               </div>
 
               <div className="glass-card rounded-2xl p-6">
-                <h3 className="font-display text-base font-semibold text-foreground mb-2">Shipping Info</h3>
-                <p className="font-body text-sm text-muted-foreground">PAN India Shipping Available</p>
-                <p className="font-body text-sm text-muted-foreground">Prepaid Orders Only · No COD</p>
+                <h3 className="font-display text-base font-semibold text-foreground mb-2">Our Location</h3>
+                <p className="font-body text-sm text-muted-foreground">📍 Patel Nagar, New Delhi</p>
+                <p className="font-body text-sm text-muted-foreground">📞 +91 92666 77222</p>
               </div>
             </div>
           </AnimatedSection>

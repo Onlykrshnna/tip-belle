@@ -31,7 +31,7 @@ const Navbar = () => {
     >
       <div className="container mx-auto flex items-center justify-between px-4">
         <a href="#hero" className="font-display text-xl font-bold text-foreground tracking-wide">
-          Artistry by Tanya
+          Tip Belle
         </a>
 
         <ul className="hidden md:flex items-center gap-8">
@@ -48,7 +48,7 @@ const Navbar = () => {
         </ul>
 
         <a
-          href="https://instagram.com/artistrybytanya__"
+          href="https://instagram.com/tipbelle.official"
           target="_blank"
           rel="noopener noreferrer"
           className="hidden md:inline-flex btn-primary text-xs"
@@ -81,7 +81,7 @@ const Navbar = () => {
             ))}
             <li>
               <a
-                href="https://instagram.com/artistrybytanya__"
+                href="https://instagram.com/tipbelle.official"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setOpen(false)}

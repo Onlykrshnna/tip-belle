@@ -24,14 +24,14 @@ const HeroSection = () => (
         className="text-center md:text-left"
       >
         <p className="font-body text-xs tracking-[0.3em] uppercase text-muted-foreground mb-4">
-          Press On Nails 💅
+          Nail Salon 💅
         </p>
         <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-foreground mb-6">
-          Artistry by{" "}
-          <span className="text-gradient italic">Tanya</span>
+          Tip{" "}
+          <span className="text-gradient italic">Belle</span>
         </h1>
         <p className="font-body text-muted-foreground max-w-md mx-auto md:mx-0 mb-6 leading-relaxed">
-          Premium handmade press-on nails designed for the modern woman. Effortless elegance in just 10 minutes — reusable, trendy, and delivered across India.
+          Nail goals? We serve them daily. Experience Artistry, Extensions, and Luxe care at our Patel Nagar studio.
         </p>
 
         <div className="flex flex-wrap gap-3 justify-center md:justify-start mb-8">
@@ -44,9 +44,9 @@ const HeroSection = () => (
         </div>
 
         <div className="flex flex-wrap gap-4 justify-center md:justify-start">
-          <a href="#collection" className="btn-primary">View Collection</a>
+          <a href="#about" className="btn-primary">Our Story</a>
           <a
-            href="https://instagram.com/artistrybytanya__"
+            href="https://instagram.com/tipbelle.official"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-secondary"

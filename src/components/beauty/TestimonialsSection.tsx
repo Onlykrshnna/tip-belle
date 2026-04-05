@@ -3,11 +3,11 @@ import { Star, ChevronLeft, ChevronRight } from "lucide-react";
 import AnimatedSection from "./AnimatedSection";
 
 const REVIEWS = [
-  { name: "Priya S.", text: "Absolutely gorgeous! The quality is amazing and they lasted a whole week. Will order again!", stars: 5 },
-  { name: "Ananya M.", text: "Best press-on nails I've ever tried. Lightweight, comfortable, and so easy to apply. Obsessed!", stars: 5 },
-  { name: "Riya K.", text: "The designs are stunning and unique. I get compliments every time I wear them. Love this brand!", stars: 5 },
-  { name: "Sneha D.", text: "Great packaging and premium feel. Worth every penny. My go-to for special occasions now.", stars: 4 },
-  { name: "Kavya P.", text: "So easy to apply! I'm not good with nails but these made me look like I just left a salon.", stars: 5 },
+  { name: "Happy Client", text: "Really happy and thanks a lot for being so patient and considerate. The nail art is exactly what I wanted!", stars: 5 },
+  { name: "Priya S.", text: "Best nail salon in Patel Nagar! The extensions are so natural and the staff is very professional.", stars: 5 },
+  { name: "Ananya M.", text: "Tip Belle is my go-to for all things nails. Their artistry is unmatched and the luxe care is worth every bit.", stars: 5 },
+  { name: "Riya K.", text: "Found them through Instagram and I'm so glad I did. The results are always stunning!", stars: 5 },
+  { name: "Sneha D.", text: "Love the vibe at Tip Belle. Krishika and her team really know their craft. Highly recommended!", stars: 5 },
 ];
 
 const TestimonialsSection = () => {

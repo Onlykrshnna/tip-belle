@@ -3,13 +3,12 @@ import { ChevronDown } from "lucide-react";
 import AnimatedSection from "./AnimatedSection";
 
 const FAQS = [
-  { q: "What are press-on nails?", a: "Press-on nails are pre-designed artificial nails that you can apply at home in minutes without salon visits. They're reusable, trendy, and give you a salon-quality finish instantly." },
-  { q: "How long does application take?", a: "Just 10 minutes! Our press-on nails come with easy-to-follow instructions and all the tools you need for a quick, mess-free application." },
-  { q: "Are these reusable?", a: "Yes! With proper care and gentle removal, each set can be worn multiple times. We include care tips with every order." },
-  { q: "Do you ship PAN India?", a: "Absolutely! We ship across India. Your press-on nail set will be carefully packaged and delivered right to your doorstep." },
-  { q: "Is COD available?", a: "Currently we operate on a prepaid basis only. No COD is available. We accept all major payment methods for a smooth checkout experience." },
-  { q: "How can I inquire about a set?", a: "You can reach us through Instagram DM (@artistrybytanya__) or WhatsApp. We're happy to help you choose the perfect set!" },
-  { q: "Can I ask for custom designs?", a: "Of course! We love creating custom sets. Share your design ideas via Instagram or WhatsApp and we'll craft something beautiful just for you." },
+  { q: "What services do you offer?", a: "Tip Belle specializes in professional nail artistry, acrylic and gel extensions, luxe manicures, and eyelash extensions. We serve all your beauty goals daily!" },
+  { q: "Where is your studio located?", a: "We are located in Patel Nagar, New Delhi. You can find our exact location on Google Maps through the link in our Instagram bio." },
+  { q: "How can I book an appointment?", a: "You can book an appointment by sending us a DM on Instagram (@tipbelle.official) or by messaging us on WhatsApp at +91 92666 77222." },
+  { q: "Do you offer custom nail art?", a: "Absolutely! Our artistry is what sets us apart. You can share your design ideas with us, and our experts will craft something unique for you." },
+  { q: "Do you have any special offers?", a: "Yes, we regularly have special offers, including our popular March offers. Follow us on Instagram to stay updated on our latest deals!" },
+  { q: "Do you provide training or courses?", a: "Yes, we offer basic to advanced nail courses. Check our 'Students' highlight on Instagram or contact us for more details." },
 ];
 
 const FAQSection = () => {
